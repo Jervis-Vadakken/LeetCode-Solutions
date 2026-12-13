@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Jervis-Vadakken/LeetCode-Solutions/tree/master/0056-merge-intervals) |
+| [0198-house-robber](https://github.com/Jervis-Vadakken/LeetCode-Solutions/tree/master/0198-house-robber) |
 ## Sorting
 |  |
 | ------- |
@@ -29,4 +30,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Jervis-Vadakken/LeetCode-Solutions/tree/master/0056-merge-intervals) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0198-house-robber](https://github.com/Jervis-Vadakken/LeetCode-Solutions/tree/master/0198-house-robber) |
 <!---LeetCode Topics End-->
